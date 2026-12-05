@@ -1,8 +1,9 @@
-# Paper 1 — Artefacto científico C1
+
+### Paper 1 — Artefacto científico C1
 
 Estudio empírico de métodos iterativos no lineales matrix-free. La campaña confirmatoria ha concluido. Esta página identifica el software y la evidencia experimental; el manuscrito y los documentos editoriales no se incluyen.
 
-## Versiones científicas
+#### Versiones científicas
 
 | Estado | Commit |
 |---|---|
@@ -12,7 +13,7 @@ Estudio empírico de métodos iterativos no lineales matrix-free. La campaña co
 
 El desarrollo posterior de `main` no sustituye estos identificadores. El tag previsto para el artefacto es `paper1-c1-v1.0.0`, asociado al estado operacional final.
 
-## Software y experimentos
+#### Software y experimentos
 
 No se duplican las implementaciones C++. Los enlaces apuntan al estado histórico pertinente.
 
@@ -32,7 +33,7 @@ No se duplican las implementaciones C++. Los enlaces apuntan al estado históric
 | Trabajo equivalente | [`compute_weq.py`](https://github.com/kapumota/chebyshev-nonlinear-lab/blob/7fdbf94a8a8b2a8842c1a6195a3b2c35e63b29df/scripts/compute_weq.py) |
 | Análisis confirmatorio | [`analyze_c1_confirmatory.py`](https://github.com/kapumota/chebyshev-nonlinear-lab/blob/7fdbf94a8a8b2a8842c1a6195a3b2c35e63b29df/scripts/analyze_c1_confirmatory.py) |
 
-## Resultados y evidencia
+#### Resultados y evidencia
 
 Los paquetes se conservan fuera del historial Git. La distribución pública se consulta en [Releases](https://github.com/kapumota/chebyshev-nonlinear-lab/releases); buscar el tag `paper1-c1-v1.0.0`. Si esa release o un activo no aparece, su publicación aún está pendiente. No se presupone disponibilidad pública de los archivos locales.
 
@@ -44,7 +45,7 @@ Los paquetes se conservan fuera del historial Git. La distribución pública se 
 
 El archivo `analysis/paired_effects.csv` del ZIP contiene las comparaciones confirmatorias; `analysis/analysis_manifest.json` documenta el análisis. Los resultados exploratorios se conservan por separado en `posthoc/`. El inventario de código de reproducción post-hoc y de figuras no se declara completo.
 
-## Compilación y reproducción del análisis
+####  Compilación y reproducción del análisis
 
 En un clon limpio e independiente, bajo Linux con Git, CMake, Ninja, un compilador C++20, Python 3 y unzip instalados:
 
@@ -72,6 +73,37 @@ python3 scripts/analyze_c1_confirmatory.py experiments/c1/confirmation/canonical
 
 Ejecutar cada paso únicamente si la comprobación anterior es satisfactoria. Comparar las salidas CSV reconstruidas con los archivos archivados en `experiments/c1/confirmation/analysis/`. No ejecutar `run_c1.py` para esta reproducción ni sobrescribir la evidencia original. La reproducción estadística no requiere repetir las mediciones temporales de C1.
 
-## Estado editorial
+####  Estado editorial
 
 [Manuscrito: información de disponibilidad](../../manuscript/paper1/README.md).
+
+
+#### Análisis complementarios post-hoc
+
+El script `recalcular.py` conserva los procedimientos de análisis exploratorio utilizados durante la auditoría científica V2.
+
+Estos análisis no forman parte del protocolo confirmatorio prerregistrado.
+
+Dependencias: Python 3, NumPy y pandas.
+
+Uso:
+
+    python3 artifacts/paper1/recalcular.py \
+        /ruta/entradas /ruta/salida
+
+Las entradas deben contener la evidencia experimental congelada
+y los costos primitivos correspondientes.
+
+El directorio de salida debe ser independiente de los datos originales.
+
+## Verificación de reproducibilidad
+
+La versión científica `paper1-c1-v1.0.0` fue recuperada desde
+un clon independiente y validada el 5 de diciembre de 2026.
+
+- Compilación C++20: satisfactoria.
+- Pruebas CPU/OpenMP: 49 de 49 satisfactorias, sin PETSc.
+- Integridad de datos: verificada mediante SHA-256.
+- Análisis confirmatorio: ejecutado satisfactoriamente.
+- Los cuatro CSV estadísticos reconstruidos coinciden byte a byte
+  con los resultados originales archivados.
