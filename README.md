@@ -4,6 +4,12 @@ Framework de investigación reproducible en C++20 para métodos iterativos no li
 
 El repositorio contiene un baseline funcional con Newton, Newton por diferencias finitas, Broyden, Newton-Kantorovich y Chebyshev, junto con rutas OpenMP, MPI y CUDA. Los problemas pequeños actualmente incluidos se conservan como pruebas numéricas, golden tests y regresión. No constituyen la escala experimental objetivo de los futuros trabajos científicos.
 
+#### Paper 1 — Estudio experimental C1
+
+La campaña confirmatoria C1 ha concluido. El código científico, el diseño experimental y las herramientas de análisis están versionados; el manuscrito se encuentra en preparación editorial y no forma parte de esta distribución pública.
+
+**[Paper 1: código, experimentos, evidencia y reproducción](artifacts/paper1/README.md)**
+
 #### Estado del baseline
 
 El baseline reconciliado dispone de:
@@ -27,7 +33,7 @@ Los casos 2x2 y 8x8 cumplen exclusivamente funciones de validación:
 - contrastar implementaciones secuenciales y paralelas
 - verificar reproducibilidad entre configuraciones
 
-La evaluación científica futura se regirá por `docs/research/LARGE_SCALE_PROTOCOL.md`.
+El diseño experimental de gran escala se documenta en `docs/research/LARGE_SCALE_PROTOCOL.md`; la campaña C1 de Paper 1 ha concluido.
 
 #### Compilación CPU y OpenMP
 
@@ -76,7 +82,7 @@ También puede utilizarse:
 ./scripts/run_bench.sh
 ```
 
-Los benchmarks actuales pertenecen al baseline. Los protocolos de gran escala se incorporarán en fases posteriores.
+Este comando ejecuta los benchmarks del baseline. La campaña científica C1 utiliza su propio plan experimental; véase la sección Paper 1.
 
 #### CUDA
 
@@ -103,7 +109,7 @@ La documentación principal se encuentra en `docs/research/`:
 
 #### Líneas de investigación
 
-Las carpetas `experiments/`, `manuscript/` y `artifacts/` reservan espacio para varias líneas de investigación. Los títulos y el número final de papers no se consideran congelados. Antes de desarrollar R1 se realizará una auditoría adversarial del estado del arte que podrá producir decisiones `GO`, `REFRAME`, `MERGE` o `KILL` para cada línea.
+Las carpetas `experiments/`, `manuscript/` y `artifacts/` organizan las líneas de investigación. Paper 1 cuenta con una campaña experimental concluida. Las demás líneas mantienen su carácter de planificación hasta contar con evidencia propia.
 
 #### Reproducibilidad
 

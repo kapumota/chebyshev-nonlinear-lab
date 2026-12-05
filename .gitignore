@@ -56,3 +56,15 @@ experiments/**/raw/*
 # Python
 __pycache__/
 *.py[cod]
+
+# Paper 1: preservación científica local y preparación editorial
+/PAPER1*.bundle
+/PAPER1*.sha256
+/PAPER1*SHA256*.txt
+/PAPER1_TAG_PROVENANCE.txt
+/PAPER1_CODE_PROVENANCE/
+/PAPER1_J0_AUDIT_INPUT/
+/experiments/c1/confirmation/
+/_submission/
+/_private/
+/_preservation/
